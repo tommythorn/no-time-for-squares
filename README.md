@@ -2,6 +2,8 @@
 
 ![](clock.png)
 
+See it in [action](https://youtube.com/live/XCnYaYjCoD8?t=1763)!
+
 # Analog Clock using a beam-racing triangle render
 
 The VGA timing is based directly on VEGA 640x480 @ 75 Hz.
